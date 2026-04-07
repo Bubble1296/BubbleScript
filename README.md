@@ -8,3 +8,8 @@
 
 ### Description
 **BubbleScript** is a programming language developed in Python. It is very similar to Python 1 and has a few small twists of its own! Simply download a copy of the latest release and enjoy!
+
+
+
+
+*DISCLAIMER: Some code was assisted by Gemini AI for debugging purposes.*
